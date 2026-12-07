@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blog — Rebecca Nicholson</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<link href="../css/blog.css" rel="stylesheet">
+</head>
+<body>
+<div class="blog-layout">
+  <aside class="blog-rail">
+    <a href="../index.html" class="rail-brand">Rebecca Nicholson</a>
+    <a href="../index.html" class="rail-back">&larr; Back to site</a>
+    <nav aria-label="Blog posts">
+      <h5>Posts</h5>
+      <ul>
+{{RAIL_ITEMS}}
+      </ul>
+    </nav>
+  </aside>
+  <main class="blog-main">
+    <p class="mb-5" style="max-width:60ch;">Updates on ongoing research, papers in progress, and things I've been thinking about.</p>
+{{INDEX_LIST}}
+  </main>
+</div>
+</body>
+</html>
